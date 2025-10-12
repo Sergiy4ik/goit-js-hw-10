@@ -1,9 +1,9 @@
 import iziToast from "izitoast";
 import "izitoast/dist/css/iziToast.min.css";
 
-const msInput = document.querySelector(".ms-input");
-const fulfilled = document.querySelector(".fulfilled-input");
-const rejected = document.querySelector(".rejected-input");
+const msInput = document.querySelector("input[name='delay']");
+const fulfilled = document.querySelector("input[value='fulfilled']");
+const rejected = document.querySelector("input[value='rejected']");
 const form = document.querySelector(".form")
 
 form.addEventListener("submit", handleClick);
